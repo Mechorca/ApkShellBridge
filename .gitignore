@@ -1,0 +1,34 @@
+# Gradle / Android build output
+.gradle/
+build/
+**/build/
+
+# Local IDE files
+.idea/
+*.iml
+local.properties
+
+# Native / Android generated caches
+.cxx/
+.externalNativeBuild/
+
+# Repack inputs and outputs
+*.apk
+*.apks
+*.aab
+*.idsig
+app/src/main/assets/
+
+# Local signing material. repack.sh generates shell.keystore when missing.
+*.keystore
+*.jks
+
+# Keep the test APK directory, but do not commit APK files placed there.
+apks/*
+!apks/.gitkeep
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
